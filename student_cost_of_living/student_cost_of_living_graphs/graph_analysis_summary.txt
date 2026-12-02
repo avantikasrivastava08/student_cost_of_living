@@ -1,0 +1,56 @@
+STUDENT COST OF LIVING - GRAPH ANALYSIS SUMMARY
+=======================================================
+Number of student records: 52
+
+Allowance (INR):
+count       52.00
+mean      6625.00
+std       5579.97
+min        500.00
+25%       3000.00
+50%       5000.00
+75%      10000.00
+max      35000.00
+
+Expenditure (INR):
+count       52.00
+mean      9125.00
+std       6821.16
+min       2000.00
+25%       5000.00
+50%       7000.00
+75%      12000.00
+max      40000.00
+
+Average expenditure by locality:
+Locality
+In-campus     10617.65
+Out-campus     8400.00
+
+Average expenditure by accommodation:
+Accommodation
+Flat                 6350.00
+Home                11000.00
+Hostel               8285.71
+In-campus Hostel    10815.79
+PG                   9100.00
+
+Average expenditure by course:
+Course
+BTech Aerospace            8666.67
+BTech CSE                  9928.57
+BTech CSE Data Science    10363.64
+BTech Cyber Security       8111.11
+Design                     7083.33
+Sustainability             4750.00
+
+Average expenditure by year:
+Year
+1    8461.54
+2    9346.15
+
+Allowance-expenditure correlation:
+0.665
+
+Note: These are descriptive comparisons. Group averages do not prove
+that course, year, locality or accommodation causes higher expenditure.

@@ -1,0 +1,61 @@
+Student_ID,Name,Monthly_Allowance_INR,Monthly_Expenditure_INR,Accommodation,Age,Gender,Locality,Campus,Year,Course
+1,Sanchita,10000,12500,Hostel,19,Female,Out-campus,Bidholi,2,BTech CSE Data Science
+2,Pawni,3000,4000,Hostel,19,Female,Out-campus,Bidholi,2,BTech CSE Data Science
+3,Veer,5000,10000,Hostel,18,,Out-campus,Bidholi,2,BTech CSE Data Science
+4,Adi,3000,4000,Flat,19,,Out-campus,Bidholi,2,BTech Cyber Security
+5,Paridhi,15000,12000,Flat,20,,Out-campus,Bidholi,2,Design
+6,Khushi,5000,13000,Home,20,,,Bidholi,2,BTech CSE Data Science
+7,Bhumika,4000,,In-campus Hostel,18,Female,In-campus,Bidholi,2,BTech CSE Data Science
+8,Mridul,2000,10000,PG,19,Male,Out-campus,Bidholi,2,BTech CSE Data Science
+9,Tarani,6000,5500,In-campus Hostel,18,Female,In-campus,Bidholi,2,BTech Aerospace
+10,Ananya,10000,9000,In-campus Hostel,19,Female,In-campus,Bidholi,2,BTech CSE Data Science
+11,Ayush,4000,5500,In-campus Hostel,18,,In-campus,Bidholi,2,BTech Cyber Security
+12,Rujal,15000,12000,In-campus Hostel,17,,In-campus,Bidholi,1,BTech Aerospace
+13,Aryan,2000,3500,Flat,20,Female,Out-campus,Bidholli,2,BTech Aerospace
+14,Varun,,2500,Flat,18,Female,Out-campus,Bidholi,1,BTech CSE
+15,Aarav,,7000,Hostel,18,Female,Out-campus,Bidholi,1,BTech CSE Data Science
+16,Ishita,5000,7000,Hostel,18,Female,Out Campus,Bidholi,1,Design
+17,Riya,4000,5000,Flat,20,Male,Out-campus,Bidholi,2,BTech Cyber Security
+18,Dev,4000,5500,PG,18,,Out-campus,Bidholi,2,Sustainability
+19,Mehak,5000,8500,hostel,19,Male,Out-campus,Bidholi,2,BTech CSE
+20,Kabir,10000,,Flat,18,Female,Out-campus,Bidholi,1,BTech CSE Data Science
+21,Aditi,,7000,Flat,19,Male,Out-campus,Bidholi,2,BTech CSE
+22,Kunal,4000,,In-campus Hostel,17,Female,In-campus,Bidholi,1,BTech Cyber Security
+23,Naina,3000,5000,Hostel,20,Male,Out-campus,Bidholi,2,BTech CSE DataScience
+24,Arnav,2000,4000,,18,Male,In-campus,Bidholi,1,Sustainability
+25,Simran,15000,15000,Hostel,18,Male,Out-campus,Bidholi,2,BTech Aerospace
+26,Yash,7000,12000,Hostel,18,Male,Out-campus,bidholi,2,BTech CSE Data Science
+27,Tanya,12000,18000,,17,Female,Out-campus,Bidholi,1,BTech Cyber Security
+28,Harsh,500,9000,Hostel,19,Male,Out-campus,Bidholi,2,BTech Aerospace
+29,Manya,3000,3000,Flat,19,Male,In Campus,Bidholi,2,BTech CSE Data Science
+30,Rohan,2000,2000,In-campus Hostel,,Female,In-campus,Bidholi,2,Design
+31,Sneha,12000,12500,PG,,Male,Out-campus,Bidholi,1,BTech CSE Data Science
+32,Laksh,35000,32000,In-campus Hostel,20,Female,In-campus,Bidholi,2,BTech CSE
+33,Diya,7000,,In-campus Hostel,18,Female,In-campus,Bidholi,2,BTech CSE Data Science
+34,Manav,10000,9500,PG ,19,Female,Out-campus,Bidholi,1,BTech CSE
+35,Aashi,2000,3500,Hostel,18,Female,Out-campus,Bidholi,2,BTech CSE Data Science
+36,Nikhil,,8000,PG,19,Male,Out-campus,Bidholi,2,BTech CSE Data Science
+37,Kritika,12000,18000,Home,20,Male,Out-campus,Bidholi,2,
+38,Samar,2000,3000,Hostel,17,Female,Out-campus,Bidholi,1,Btech CSE
+39,Navya,5000,6000,Home,19,Female,Out-campus,Bidholi,2,BTech Cyber Security
+40,Pranav,12000,13500,Hostel,17,Male,Out-campus,Bidholi,1,
+41,Muskan,6000,40000,In-campus Hostel,19,Male,In-campus,Bidholi,2,BTech CSE Data Science
+42,Dhruv,6000,6000,Hostel,18,Female,Out-campus,Bidholi,2,Design
+43,Ira,12000,16500,In-campus Hostel,19,female,In-campus,Bidholi,2,BTech Cyber Security
+44,Aditya,3000,5000,In-campus Hostel,18,,In-campus,Bidholi,2,BTech CSE Data Science
+45,Sakshi,12000,14500,Flat,,Female,Out-campus,Bidholi,2,BTech CSE Data Science
+46,Raghav,4000,6500,In-campus Hostel,19,Female,,Bidholi,2,BTech CSE Data Science
+47,Anvi,4000,6000,In Campus Hostel,20,Female,In-campus,Bidholi,2,BTech Cyber Security
+48,Shaurya,2000,,In-campus Hostel,18,Female,In-campus,Bidholi,1,BTech Aerospace
+49,Palak,4000,7000,Home,19,Male,Out-campus,Bidholi,2,B.Tech CSE
+50,Vivaan,7000,12000,In-campus Hostel,19,MALE,In-campus,Bidholi,2,Design
+51,Siya,3000,3500,In-campus Hostel,19,Male,,Bidholi,2,Design
+52,Riya,4000,5000,Flat,20,Male,Out-campus,Bidholi,2,BTech Cyber Security
+2,Pawni,3000,4000,Hostel,19,Female,Out-campus,Bidholi,2,BTech CSE Data Science
+5,Paridhi,15000,12000,Flat,20,,Out-campus,Bidholi,2,Design
+9,Tarani,6000,5500,In-campus Hostel,18,Female,In-campus,Bidholi,2,BTech Aerospace
+14,Varun,,2500,Flat,18,Female,Out-campus,Bidholi,1,BTech CSE
+21,Aditi,,7000,Flat,19,Male,Out-campus,Bidholi,2,BTech CSE
+27,Tanya,12000,18000,,17,Female,Out-campus,Bidholi,1,BTech Cyber Security
+35,Aashi,2000,3500,Hostel,18,Female,Out-campus,Bidholi,2,BTech CSE Data Science
+44,Aditya,3000,5000,In-campus Hostel,18,,In-campus,Bidholi,2,BTech CSE Data Science

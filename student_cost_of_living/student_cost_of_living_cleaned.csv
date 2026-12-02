@@ -1,0 +1,53 @@
+Student_ID,Name,Monthly_Allowance_INR,Monthly_Expenditure_INR,Accommodation,Age,Gender,Locality,Campus,Year,Course
+1,Sanchita,10000.0,12500.0,Hostel,19.0,Female,Out-campus,Bidholi,2,BTech CSE Data Science
+2,Pawni,3000.0,4000.0,Hostel,19.0,Female,Out-campus,Bidholi,2,BTech CSE Data Science
+3,Veer,5000.0,10000.0,Hostel,18.0,Female,Out-campus,Bidholi,2,BTech CSE Data Science
+4,Adi,3000.0,4000.0,Flat,19.0,Female,Out-campus,Bidholi,2,BTech Cyber Security
+5,Paridhi,15000.0,12000.0,Flat,20.0,Female,Out-campus,Bidholi,2,Design
+6,Khushi,5000.0,13000.0,Home,20.0,Female,Out-campus,Bidholi,2,BTech CSE Data Science
+7,Bhumika,4000.0,7000.0,In-campus Hostel,18.0,Female,In-campus,Bidholi,2,BTech CSE Data Science
+8,Mridul,2000.0,10000.0,PG,19.0,Male,Out-campus,Bidholi,2,BTech CSE Data Science
+9,Tarani,6000.0,5500.0,In-campus Hostel,18.0,Female,In-campus,Bidholi,2,BTech Aerospace
+10,Ananya,10000.0,9000.0,In-campus Hostel,19.0,Female,In-campus,Bidholi,2,BTech CSE Data Science
+11,Ayush,4000.0,5500.0,In-campus Hostel,18.0,Female,In-campus,Bidholi,2,BTech Cyber Security
+12,Rujal,15000.0,12000.0,In-campus Hostel,17.0,Female,In-campus,Bidholi,1,BTech Aerospace
+13,Aryan,2000.0,3500.0,Flat,20.0,Female,Out-campus,Bidholi,2,BTech Aerospace
+14,Varun,5000.0,2500.0,Flat,18.0,Female,Out-campus,Bidholi,1,BTech CSE
+15,Aarav,5000.0,7000.0,Hostel,18.0,Female,Out-campus,Bidholi,1,BTech CSE Data Science
+16,Ishita,5000.0,7000.0,Hostel,18.0,Female,Out-campus,Bidholi,1,Design
+17,Riya,4000.0,5000.0,Flat,20.0,Male,Out-campus,Bidholi,2,BTech Cyber Security
+18,Dev,4000.0,5500.0,PG,18.0,Female,Out-campus,Bidholi,2,Sustainability
+19,Mehak,5000.0,8500.0,Hostel,19.0,Male,Out-campus,Bidholi,2,BTech CSE
+20,Kabir,10000.0,7000.0,Flat,18.0,Female,Out-campus,Bidholi,1,BTech CSE Data Science
+21,Aditi,5000.0,7000.0,Flat,19.0,Male,Out-campus,Bidholi,2,BTech CSE
+22,Kunal,4000.0,7000.0,In-campus Hostel,17.0,Female,In-campus,Bidholi,1,BTech Cyber Security
+23,Naina,3000.0,5000.0,Hostel,20.0,Male,Out-campus,Bidholi,2,BTech CSE Data Science
+24,Arnav,2000.0,4000.0,In-campus Hostel,18.0,Male,In-campus,Bidholi,1,Sustainability
+25,Simran,15000.0,15000.0,Hostel,18.0,Male,Out-campus,Bidholi,2,BTech Aerospace
+26,Yash,7000.0,12000.0,Hostel,18.0,Male,Out-campus,Bidholi,2,BTech CSE Data Science
+27,Tanya,12000.0,18000.0,In-campus Hostel,17.0,Female,Out-campus,Bidholi,1,BTech Cyber Security
+28,Harsh,500.0,9000.0,Hostel,19.0,Male,Out-campus,Bidholi,2,BTech Aerospace
+29,Manya,3000.0,3000.0,Flat,19.0,Male,In-campus,Bidholi,2,BTech CSE Data Science
+30,Rohan,2000.0,2000.0,In-campus Hostel,19.0,Female,In-campus,Bidholi,2,Design
+31,Sneha,12000.0,12500.0,PG,19.0,Male,Out-campus,Bidholi,1,BTech CSE Data Science
+32,Laksh,35000.0,32000.0,In-campus Hostel,20.0,Female,In-campus,Bidholi,2,BTech CSE
+33,Diya,7000.0,7000.0,In-campus Hostel,18.0,Female,In-campus,Bidholi,2,BTech CSE Data Science
+34,Manav,10000.0,9500.0,PG,19.0,Female,Out-campus,Bidholi,1,BTech CSE
+35,Aashi,2000.0,3500.0,Hostel,18.0,Female,Out-campus,Bidholi,2,BTech CSE Data Science
+36,Nikhil,5000.0,8000.0,PG,19.0,Male,Out-campus,Bidholi,2,BTech CSE Data Science
+37,Kritika,12000.0,18000.0,Home,20.0,Male,Out-campus,Bidholi,2,BTech CSE Data Science
+38,Samar,2000.0,3000.0,Hostel,17.0,Female,Out-campus,Bidholi,1,BTech CSE
+39,Navya,5000.0,6000.0,Home,19.0,Female,Out-campus,Bidholi,2,BTech Cyber Security
+40,Pranav,12000.0,13500.0,Hostel,17.0,Male,Out-campus,Bidholi,1,BTech CSE Data Science
+41,Muskan,6000.0,40000.0,In-campus Hostel,19.0,Male,In-campus,Bidholi,2,BTech CSE Data Science
+42,Dhruv,6000.0,6000.0,Hostel,18.0,Female,Out-campus,Bidholi,2,Design
+43,Ira,12000.0,16500.0,In-campus Hostel,19.0,Female,In-campus,Bidholi,2,BTech Cyber Security
+44,Aditya,3000.0,5000.0,In-campus Hostel,18.0,Female,In-campus,Bidholi,2,BTech CSE Data Science
+45,Sakshi,12000.0,14500.0,Flat,19.0,Female,Out-campus,Bidholi,2,BTech CSE Data Science
+46,Raghav,4000.0,6500.0,In-campus Hostel,19.0,Female,Out-campus,Bidholi,2,BTech CSE Data Science
+47,Anvi,4000.0,6000.0,In-campus Hostel,20.0,Female,In-campus,Bidholi,2,BTech Cyber Security
+48,Shaurya,2000.0,7000.0,In-campus Hostel,18.0,Female,In-campus,Bidholi,1,BTech Aerospace
+49,Palak,4000.0,7000.0,Home,19.0,Male,Out-campus,Bidholi,2,BTech CSE
+50,Vivaan,7000.0,12000.0,In-campus Hostel,19.0,Male,In-campus,Bidholi,2,Design
+51,Siya,3000.0,3500.0,In-campus Hostel,19.0,Male,Out-campus,Bidholi,2,Design
+52,Riya,4000.0,5000.0,Flat,20.0,Male,Out-campus,Bidholi,2,BTech Cyber Security
